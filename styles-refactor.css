@@ -1,0 +1,132 @@
+:root {
+    /* Colors */
+    --color-primary: #6c63ff;
+    --color-secondary: #f4c2ff;
+    --color-background: #f5f3ff;
+    --color-surface: #ffffff;
+    --color-text: #333333;
+    --color-border: #d9d4f5;
+
+    /* Fonts */
+    --font-body: Arial, sans-serif;
+    --font-heading: Georgia, serif;
+
+    /* Font sizes */
+    --font-size-md: 1rem;
+    --font-size-lg: 1.5rem;
+    --font-size-xxl: 3.5rem;
+
+    /* Spacing */
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+
+    /* Borders and effects */
+    --radius-md: 8px;
+    --focus-outline: 2px solid var(--color-secondary);
+    --shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* === Base Styles === */
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    text-align: center;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: var(--font-size-xxl);
+    margin-bottom: var(--space-2);
+}
+
+h2,
+.card-title {
+    font-size: var(--font-size-lg);
+}
+
+p {
+    font-size: var(--font-size-md);
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto var(--space-2);
+}
+
+/* === Layout === */
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: var(--space-3);
+    text-align: center;
+}
+
+.section-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-3);
+}
+
+/* === Buttons === */
+
+.btn {
+    padding: var(--space-1) var(--space-2);
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-md);
+    cursor: pointer;
+    box-shadow: var(--shadow);
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.btn:focus {
+    outline: var(--focus-outline);
+    outline-offset: 2px;
+}
+
+/* === Cards === */
+
+.card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: var(--space-2);
+    max-width: 500px;
+    box-shadow: var(--shadow);
+}
+
+/* === Responsive Styles === */
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .container {
+        padding: var(--space-2);
+    }
+
+    .card {
+        max-width: 100%;
+    }
+}
